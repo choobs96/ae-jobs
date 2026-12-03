@@ -1,0 +1,24 @@
+What the role is:
+ You will be part of the team shaping enterprise HR reporting and analytics capabilities to support digital transformation and evidence-based decision-making across the Ministry of Defence (MINDEF) and the Singapore Armed Forces (SAF). As part of the next-generation HR system implementation, you will translate business needs into clear functional specifications and support the responsible deployment of AI and AI Agent initiatives across the HR Transformation Office.
+ What you will be working on:
+ - Review and refine reporting requirements, clarify business rules and data needs, and rationalise legacy reports
+- Assess reporting options against HCM SaaS capabilities, review functional designs, and coordinate cross-track dependencies
+- Coordinate business testing, report validation, defect resolution, and self-service reporting enablement
+- Assess AI and AI Agent use cases for business value, feasibility, data readiness, and implementation risks
+- Monitor AI implementation progress, governance reviews, approvals and risks, and coordinate validation, human oversight and post-deployment monitoring arrangements
+Challenge(s)
+- Challenging legacy reporting practices and balancing diverse business requirements with standard HCM SaaS capabilities, while promoting simplification, rationalisation and self-service reporting over unnecessary customisation
+- Analysing and refining reporting requirements that may vary in completeness and clarity, and working directly with business users to establish underlying needs and intended outcomes
+- Identifying and managing cross-track dependencies relating to data availability, data quality, HCM configuration, business rules and report authorisation, ensuring that reporting needs are adequately considered during system design
+ What we are looking for:
+ - Education in Computer Science, Information Systems, Business Analytics, Data Science, Engineering, Business, or a related discipline is preferred
+- At least 5 years of relevant experience in business analysis and requirements gathering, business intelligence, reporting or dashboard development, or enterprise system implementation is preferred
+- Knowledge of data analysis, data modelling, SQL, Excel, or Power BI is advantageous
+- Familiarity with Oracle HCM SaaS, OTBI, BI Publisher, Fusion Data Intelligence (FDI), Artificial Intelligence Data Platform (AIDP), user-centric design, Agile delivery, or AI-enabled analytics is beneficial
+- Knowledge or experience in AI and AI Agent implementation, use case assessment, implementation governance, risk management, or responsible AI practices is advantageous
+- Strong analytical and problem-solving skills, with the ability to translate business processes and reporting needs into functional specifications
+- Good communication and stakeholder management skills, with the ability to bridge business and technical perspectives and work effectively across functional teams
+Appointment will be commensurate with your experience.
+Only shortlisted candidates will be notified.
+ About MINDEF
+ The mission of MINDEF and the Singapore Armed Forces is to enhance Singapore's peace and security through deterrence and diplomacy, and should these fail, to secure a swift and decisive victory over the aggressor. The Defence Executive Officer (DXO) scheme is the non-uniformed career scheme of MINDEF that offers myriad opportunities in various job functions, such as corporate communications, cyber security, data analytics and visualisation, defence policy, finance, HR, psychology, and more. Embodying the same level of commitment towards defence, DXOs work together with their military counterparts to contribute to MINDEF/SAF’s mission and ensure Singapore's security and stability. United by this common cause, our lines of defence complement each other to secure the prosperity and progress of our nation.

@@ -1,0 +1,46 @@
+About GIC 
+GIC is one of the world's largest sovereign wealth funds. With over 2,000 employees across 11 locations around the world, we invest in more than 40 countries globally across asset classes and businesses. Working at GIC gives you exposure to an extraordinary network of the world's industry leaders. As a leading global long-term investor, we work at the Point of Impact for Singapore's financial future, and the communities we invest in worldwide.
+ Technology Group 
+We experiment, design, and lead a 24×7 global business where we support core capabilities in asset management, trading, investment operations, and risk management. We deliver secure, reliable, and integrated solutions, and provide insights on new and emerging technologies.
+ Strategy, Architecture, and Transformation Group 
+The Strategy, Architecture & Transformation (SAT) group shapes and drives GIC’s technology strategy, ensuring alignment with business priorities and enterprise goals. Bringing together expertise in strategy, architecture, engineering, and transformation, the team strengthens governance, promotes consistency, and accelerates delivery across the Technology Group. Through modern practices and close collaboration, SAT leads the development of an architectural strategy that reinforces oversight and accountability while enabling reliable, scalable solutions and informed decision making across the Technology Group and, more broadly, across GIC.
+ What impact can you make in this role? 
+ This role uses agentic AI to design and build data models. You will direct AI agents to generate, test and document models, and apply your Data Vault 2.0 expertise to review and refine what they produce.
+ What will you do as a Data Modeler? 
+ Design and build conceptual, logical and physical data models using Data Vault 2.0, with agentic AI generating first drafts from source metadata, profiling results and business requirements.
+ Build and maintain the AI agents, prompts and workflows that generate models, source-to-target mappings, DDL and documentation.
+ Review, validate and correct AI-generated models before release, and keep a human sign-off on every model that goes to production.
+ Define the Data Vault 2.0 modelling standards and encode them as rules, templates and checks that the agents follow.
+ Design the Raw Vault, Business Vault and information marts (Kimball star schemas, flat views) for the Lakehouse.
+ Use AI agents to test models against scenarios such as late-arriving data, source system changes, key collisions and historical restatement, and to tune them for performance.
+ Keep metadata, mappings, lineage and model versions current, with agents generating and refreshing the documentation.
+ Connect AI-generated models to automation frameworks such as dbt (AutomateDV/datavault4dbt), WhereScape or VaultSpeed so they deploy through metadata-driven pipelines.
+ Lead workshops with business and technology teams to capture requirements, business concepts, business keys and relationships, and turn them into inputs the agents can use.
+ Measure how much agentic AI speeds up model delivery and improves quality, track adoption of the models, and keep improving the workflow.
+ What makes you a successful candidate? 
+ Mandatory 
+ Proven hands-on experience designing and delivering Data Vault 2.0 models in production. Certified Data Vault 2.0 Practitioner (CDVP2) or equivalent certification is strongly preferred.
+ Hands-on experience using agentic AI or LLM-based tools (for example Claude, ChatGPT, GitHub Copilot, LangGraph or custom agent frameworks) to generate, validate or document data models.
+ Education and experience 
+ Bachelor's degree in Computer Science, Information Technology or a similar field.
+ 5–7 years of hands-on experience in data modelling and data architecture.
+ Technical skills 
+ Ability to write effective prompts, design multi-step agent workflows, and set the governance and quality controls that AI-generated output needs.
+ Experience with other modelling approaches, including Kimball dimensional modelling (star and snowflake schemas, slowly changing dimensions) and Inmon/3NF modelling.
+ Strong, advanced SQL, data profiling and normalisation skills on RDBMS such as Oracle, MS SQL Server or MySQL. Python for building agents and automation is a plus.
+ Working knowledge of Data Vault automation tools such as dbt, WhereScape or VaultSpeed, and modelling tools such as Erwin, ER/Studio or SqlDBM.
+ Beneficial 
+ Hands-on experience with Databricks and Snowflake.
+ Soft skills 
+ Strong communication and stakeholder management skills, for working with senior management, business end users, data analysts, engineers and vendors.
+ Preferred experience and/or certification in one or more of these areas 
+ Wealth Management, Investment Management or Investment Banking
+ Market risk certification, FRM, CFA or equivalent
+ Work at the Point of Impact 
+We need to be forward-looking to attract the right people to help us become the Leading Global Long-term Investor. Join our ambitious, agile, and diverse teams - be empowered to push boundaries and pursue innovative ideas, share your views, and be heard. Be anchored on our PRIME Values: Prudence, Respect, Integrity, Merit and Excellence, which guides us in how we make our day-to-day decisions. We strive to inspire. To make an impact.     
+ Flexibility at GIC 
+At GIC, our offices are vibrant hubs for ideation, professional growth, and interpersonal connection.  At the same time, we believe that flexibility allows us to do our best work and be our best selves.  Thus, our teams come into the office four days per week to harness the benefits of in-person collaboration, but have the flexibility to choose which days they work from home and adjust this arrangement as situational needs arise.
+ GIC is an equal opportunity employer  
+GIC is an equal opportunity employer, and we value diversity. We do not discriminate based on race, religion, color, national origin, sex, gender, gender expression, sexual orientation, age, marital status, veteran status, or disability status. We will ensure that individuals with disabilities are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment.
+ Learn more about our Technology Group here:  
+ https://gic.careers/group/technology-group/

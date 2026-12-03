@@ -1,0 +1,39 @@
+GIC is one of the world’s largest sovereign wealth funds. With over 2,000 employees across 11 locations around the world, we invest in more than 40 countries globally across asset classes and businesses. Working at GIC gives you exposure to an extraordinary network of the world’s industry leaders. As a leading global long-term investor, we Work at the Point of Impact for Singapore’s financial future, and the communities we invest in worldwide. 
+ Enterprise and Data Technology
+ Enterprise & Data Technology builds and advances the technology that underpins our enterprise and data capabilities. It brings together our core technology and data experts to design and deliver platforms for integration, analytics, and innovation. By combining these strengths into one coordinated group, we create seamless solutions that connect systems, improve data accessibility, and leverages AI at the platform level to enable smarter decision-making. Through modern, scalable, and secure technology, the team empowers the organisation with tools that drive insight, collaboration, and operational excellence. 
+ What impact can you make in this role?   
+You will be empowered to be at the top of your game by providing strategic partnership, and innovative technology solutions that supports GIC’s vision of being a tech-driven, global, long-term investment firm.
+ What will you do as a Data Product Manager? 
+ Define the product vision, strategy and roadmap for your data domain, aligned with GIC’s broader data strategy and focused on measurable business outcomes and commercial viability.
+ Build a strong understanding of the relevant investment asset class, business processes and user workflows. Engage stakeholders across GIC to discover needs, translate them into product requirements, and prioritise based on business value, feasibility, risk and reuse.
+ Own the data product end to end—from discovery and design through engineering delivery, launch, adoption and ongoing improvement.
+ Partner with developers, data engineers, architects and technology teams to shape solution designs, clarify requirements, resolve trade-offs and deliver against agreed outcomes. Ensure solutions meet functional and non-functional requirements, including scalability, reliability, performance, security and maintainability.
+ Ensure data products are fit for purpose and operated effectively, with clear expectations for data quality, service levels, monitoring, support, resilience and lifecycle management.
+ Work with data governance, security, risk and other control functions to embed appropriate standards and controls—including data ownership, lineage, access, privacy, quality and permitted use—throughout the product lifecycle.
+ Drive adoption and reuse by enabling users, supporting onboarding and change management, and identifying opportunities to align or share solutions across business units with similar data needs.
+ Lead and guide cross-functional product teams to deliver outcomes effectively. Foster a product mindset, strengthen product, engineering and delivery practices, and contribute to budget and resource planning.
+ What qualifications or skills should you possess in this role? 
+ At least 8 to 10 years of relevant experience in data, finance or asset management industry 
+ At least 5 years in product manager role. 
+ People leadership experience of manager-of-managers 
+ Bachelor’s in Computer Engineering/Science, Data Science or relevant disciplines 
+ Possess good knowledge of financial instruments and markets. 
+ Experience in data engineering and platform in one or more areas: 
+ Major Cloud-based Data Platforms (such as Snowflake, Redshift, RDS) 
+ Data Lake/Big Data Technology (such as Cloudera, Databricks, EMR) 
+ Data Virtualization Technology (such as Denodo) 
+ Data Streaming Technology (such as Kafka, TIBCO) 
+ Business Intelligence (such as Tableau, PowerBI) 
+ Search Technology(such as Solr, Fusion)  
+ O365 Suite 
+ Experience with AI, machine learning, NLP, deep learning modelling, model management and unstructured data handling 
+ Ability to engage with business, gather requirements on business needs and translating them into data solutions 
+ Strong communication and people engagement skills to interact internally within team and externally across functions to design and develop solutions 
+ Self-driven, pro-active and great sense of purpose to relook existing data usage and implement innovation to strive for greater quality and efficiency of data solutions 
+ Exposure to financial services industries or Environmental,  Social, and Governance (ESG) work is a plus 
+ Work at the Point of Impact 
+We need to be forward-looking to attract the right people to help us become the Leading Global Long-term Investor. Join our ambitious, agile, and diverse teams - be empowered to push boundaries and pursue innovative ideas, share your views, and be heard. Be anchored on our PRIME Values: Prudence, Respect, Integrity, Merit and Excellence, which guides us in how we make our day-to-day decisions. We strive to inspire. To make an impact. 
+ GIC is a Great Place to Work 
+At GIC, we believe sustainable high performance is driven by high expectations and a commitment to excellence, as well as empowerment and flexibility.  As such, we currently operate under a hybrid model in which most employees spend 3-4 days in office and 1-2 days working from home each week. This balance allows us to preserve the ‘office as a hub’ for ideation, professional growth, and interpersonal connection, while giving our employees the flexibility to do their best work and be their best selves.
+ GIC is an equal opportunity employer  
+As an employer, we passionately believe every individual brings with them unique diversity of thought and perspectives to meaningfully enrich perspectives of GIC teams to drive competitive performance. An inclusive environment yields exceptional contribution.

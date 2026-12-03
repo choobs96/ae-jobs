@@ -1,0 +1,50 @@
+What the role is:
+ We are looking for a hands-on investment-data specialist to join a development team to deliver a trusted data product that supports the entire investment process, from portfolio management and trade execution to risk management and performance attribution. You will bring practical understanding of public-market investments and investment operations to validate user needs, workflows, data meaning, reconciliation rules, investment and risk outputs, and business acceptance evidence. You should have experience in an asset manager or bank with a strong, end-to-end, data product. You will personally maintain user stories and workflows, business requirements traceability and acceptance documentation throughout delivery.
+The role sits in a four-person delivery team set up to establish a unified investment data architecture that enables generative AI use cases. You will design and drive implementation of three unified data layers — portfolio holdings, structured market and economic data, and unstructured research, news and sell-side content — together with the reconciliation and retrieval infrastructure that supports specific use cases across the investment value chain. You will join at the start of the build phase, designing against a product vision and user stories.
+You will recommend business acceptance on the basis of evidence. Accountable business owners retain formal sign-off, while architectural decisions and AI implementation remain with the relevant technical specialists. 
+ What you will be working on:
+ Investment use cases and workflows
+ Validate user stories, business scenarios and acceptance criteria against portfolio-manager questions, decision workflows and confirmed product outcomes; identify gaps, dependencies and ambiguous requirements.
+ Review the investment and operational workflows relevant to the product, including trades, positions, cash, corporate actions, pricing, valuation and exception handling, and clarify how timing or source differences affect outputs.
+ Work with investment, risk and operations stakeholders to validate that portfolio data, market information and research can be combined into meaningful investment and risk views.
+ Business requirements ownership and traceability
+ Personally own, write and maintain business requirements, user stories, acceptance criteria and supporting business analysis artefacts across the delivery lifecycle, ensuring they reflect confirmed investment decision workflows and outcomes.
+ Facilitate validation sessions with portfolio managers, investment operations, risk, finance and data owners; document decisions, resolve ambiguities and track outstanding issues and dependencies.
+ Maintain requirements traceability linking investment use cases, source data and business definitions, reconciliation rules, assisted-mode controls, test cases, defects and business acceptance evidence.
+ Assess and document business change impacts across data sources, workflows, product outputs and acceptance criteria; keep requirements and supporting artefacts current as the solution evolves.
+ Data semantics, quality and reconciliation
+ Validate business definitions for portfolios, securities, positions, transactions, prices, valuations, benchmarks, exposures and relevant performance/risk measures; confirm as-of dates, currencies, units and use of investment versus accounting book-of-record views.
+ Define and validate business reconciliation rules, including matching criteria, tolerances, break classifications, owners and escalation routes; review data mappings and investigate material discrepancies with data owners and engineers.
+ Validate relevance, time applicability, source attribution and permitted use of structured market/economic data and unstructured research/news used by the product.
+ Investment analytics and assisted-mode controls
+ Assess the business reasonableness and interpretation of investment and risk outputs against agreed methods and reference results, involving specialist methodology owners where needed.
+ Validate assisted-mode user workflows for both AI capabilities, covering human review, source evidence and traceability, stale or conflicting inputs, uncertainty, exceptions, override and fallback behaviour where relevant to the approved design.
+ Challenge unsupported or misleading AI-generated explanations or proposals and document evidence, limitations and unresolved business risks for accountable stakeholders.
+ Business testing and acceptance
+ Personally maintain business test scenarios, test data, expected results, execution records and acceptance evidence, coordinating UAT with portfolio managers, business testers and data owners, including negative and exception cases.
+ Maintain business defects and retest records, document residual risks and acceptance recommendations against agreed criteria, and prepare a complete evidence pack for accountable business owners to provide formal sign-off.
+ Bridge investment, operations, risk, finance and data owners with the four-person delivery team; support product demonstrations, knowledge transfer and agreed transition to support.
+ What we are looking for:
+ Must have
+ At least 5 years of relevant investment-management, portfolio-data, investment-operations, investment-analytics or investment-technology business-analysis experience, or equivalent demonstrable depth in the capabilities required.
+ Strong practical understanding of public-market instruments and data, with depth in at least one of fixed income/rates, FX, equities or derivatives and working familiarity with other relevant asset classes.
+ Ability to interpret positions, transactions, pricing, holdings, benchmarks and exposures, including key distinctions between investment and accounting views of data.
+ Demonstrated experience investigating investment-data quality issues or reconciliations, validating business rules and explaining discrepancies to business and technical stakeholders.
+ Demonstrated experience independently writing and maintaining business requirements, user stories, acceptance criteria, workflow documentation and requirements traceability, as well as preparing business test and acceptance artefacts.
+ Ability to query and check datasets using practical SQL and spreadsheet tools, and to communicate conclusions clearly to investment users and engineers.
+ Hands-on experience using industry standard data solutions such as Snowflake or Databricks.
+ Working understanding of investment-risk and valuation concepts sufficient to challenge the interpretation of outputs and seek specialist input when necessary.
+ Degree in Finance, Economics, Accounting, Information Systems, Engineering or a related field, or equivalent relevant experience.
+ Working knowledge of Agile, iterative or traditional software development lifecycles, including business change-impact assessment, issue management, testing and controlled acceptance.
+ Preferred
+ Experience with front-to-back investment management platforms, including their data models and data management capabilities.
+ Exposure to AI-assisted investment, research or analytics tools and the validation of human-review, transparency or source-grounding controls.
+ Familiarity with market/reference data providers, data lineage and governance, or portfolio analytics and business-intelligence tools.
+ CFA, FRM or CAIA (completed or in progress), or basic Python skills for data validation.
+ Personal attributes
+ Grounds product and data decisions in observable investment and operational practice.
+ Challenges questionable outputs constructively and documents evidence and unresolved risks.
+ Builds trust with investment professionals, testers, data owners and engineering specialists.
+ You will be working in a fast-paced environment that would require the ability to manage multiple priorities and needs of stakeholders, as well as the agility to respond to changes and developments. As part of the shortlisting process for this role, you may be required to complete a medical declaration and/or undergo further assessment. This is a 3-year contract. All applicants will be notified on whether they are shortlisted or not within 4 weeks of the closing date of this job posting. 
+ About Monetary Authority of Singapore
+ MAS is the central bank of Singapore. Our mission is to promote sustained non-inflationary economic growth, and a sound and progressive financial centre.

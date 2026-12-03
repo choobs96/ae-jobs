@@ -1,0 +1,26 @@
+What the role is:
+ You will lead the development of the team's integrated data and performance management framework, bringing together Work Plan objectives, key performance indicators (KPIs) and HR administrative operations indicators through common data standards, digital reporting and meaningful analytics. This role enables leadership to understand team-wide performance, identify emerging risks and direct timely interventions.
+ What you will be working on:
+ - Design and establish a team-wide KPI and performance data architecture that links strategic objectives, operational outcomes and sub-unit measures
+- Work with designated sub-unit data leads and process owners to define data sources, common definitions, reporting standards and data-quality controls
+- Build and enhance integrated dashboards and automated reporting workflows using approved digital tools, including Microsoft 365, Power BI and Power Apps where appropriate
+- Analyse trends, performance gaps, dependencies and risks to generate actionable management insights
+- Prepare consolidated performance assessments and decision-support materials for leadership, and track management directions and resolution of priority issues
+- Drive improvements to reporting processes, data governance and adoption, reducing duplication and manual consolidation while retaining clear sub-unit accountability
+Challenge(s)
+- Architecting a coherent team-wide performance picture from fragmented sources, diverse processes and uneven data maturity
+- Ensuring that KPIs measure meaningful operational outcomes, rather than simply reporting activity or data volumes
+- Driving adoption of common data standards and digital reporting across multiple stakeholders without displacing sub-unit process ownership
+ What we are looking for:
+ - Education in Data Science, Business Analytics, Information Systems, Computer Science, Statistics, or a related field is preferred
+- At least 5 years of relevant experience in data analytics, business intelligence, operations or organisational performance management, HR administration, process improvement or governance is preferred
+- Familiarity with Microsoft 365, Power BI, Power Apps or comparable tools is advantageous
+- Strong analytical and problem-solving capability
+- Practical knowledge of KPI design, data modelling, dashboards and reporting automation
+- Good stakeholder engagement and communication skills
+- Systematic, proactive and results-oriented approach
+(Applicants with no experience may apply.)
+Appointment will be commensurate with your experience.
+Only shortlisted candidates will be notified.
+ About MINDEF
+ The mission of MINDEF and the Singapore Armed Forces is to enhance Singapore's peace and security through deterrence and diplomacy, and should these fail, to secure a swift and decisive victory over the aggressor. The Defence Executive Officer (DXO) scheme is the non-uniformed career scheme of MINDEF that offers myriad opportunities in various job functions, such as corporate communications, cyber security, data analytics and visualisation, defence policy, finance, HR, psychology, and more. Embodying the same level of commitment towards defence, DXOs work together with their military counterparts to contribute to MINDEF/SAF’s mission and ensure Singapore's security and stability. United by this common cause, our lines of defence complement each other to secure the prosperity and progress of our nation.

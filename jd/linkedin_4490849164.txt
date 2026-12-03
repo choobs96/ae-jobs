@@ -1,0 +1,52 @@
+Job Description:
+Rakuten International oversees 7 businesses with over 4,000 employees globally. The brand is recognized for its leadership and innovation in e-commerce, digital content, advertising, entertainment and communications, bringing the joy of discovery and access to more than 1 billion members across the world. Our teams deliver on the company’s mission to delight merchants and customers through innovation, optimism, and teamwork.
+Rakuten Viki is a global entertainment streaming platform that specializes in Asian content. Our platform enables millions of viewers to discover and enjoy primetime shows and movies, subtitled in over 150 languages. Headquartered in San Mateo, California, we also have offices in Singapore, Seoul, and Shanghai, ensuring a strong global presence and a deep connection to the heart of Asian entertainment.
+Our platform is home to a large and loyal community of fans who share a passion for Asian culture and entertainment. Join us in our mission to bridge cultures and connect the world to Asian entertainment. At Rakuten Viki, we offer a chance to be part of a global community that celebrates culture, creativity, and connection.
+About The Data Platform Team
+The Data Platform team manages Viki's core data infrastructure. We have built a unified Data Lakehouse so teams can build data products on top of it. Our job is to turn raw user behavior and monetization data into clean, trusted tables using tools like dbt and Airflow.
+We are in a major build phase: making the platform faster to work with, more cost-effective, and ready for ML models and advanced self-serve analytics. The team owns the infrastructure, the code, the production setup, the automation in our workflows and everything around it. Our data serves Data Analysts, Product Managers, Marketing, Content Operations, CRM and other teams across Viki.
+Position Overview
+Based in Singapore and reporting to the Engineering Manager, Data Platform, the Senior Data Engineer is a hands-on builder who owns major parts of our lakehouse and pipelines end to end. You will design and deliver scalable data systems, set the technical bar through design reviews and code reviews, and mentor other engineers on the team.
+The ideal candidate combines strong software engineering foundations with deep data engineering experience. You can turn ambiguous business needs into well-designed data solutions, and you keep improving how the team builds, tests and runs its platform.
+Key Responsibilities
+Design, build and own scalable batch and streaming pipelines on our data platform for behavioral, monetization and other business data.
+Lead the technical design of platform components: write design docs, weigh trade-offs, and drive decisions with the team.
+Contribute to the platform evolution, including migrating and decommissioning legacy systems with zero disruption to critical business workflows.
+Uphold engineering excellence through CI/CD for data, automated testing, logging, monitoring, alerting and observability.
+Put data governance into practice: metadata and lineage (DataHub), data quality rules, PII handling, and automated privacy and compliance workflows (e.g. GDPR, CCPA, PDPA).
+Build data models and self-serve datasets for analysts and business teams, supporting our BI layer (Looker) and data activation (e.g. Reverse ETL via Census).
+Optimize the performance and cost of compute and storage, including query optimization and FinOps practices.
+Build the foundations for AI readiness and real-time event streaming (e.g. Kafka, Snowplow).
+Perform root cause analysis on internal and external data systems, calling out data and system issues and improvements in a timely manner.
+Contribute to POCs evaluating SaaS or PaaS vendors that solve specific problems in our architecture.
+Review the team's PRs, maintain high standards of code quality, and mentor junior engineers on technically complex parts of the system.
+Automate repeatable workflows, including exploring agentic AI where it adds value.
+Required Qualifications
+Bachelor's or Master's in Computer Science or a related field, or equivalent experience building software systems or products.
+6+ years of experience developing production-critical software, including 4+ years building data systems.
+Strong software engineering foundations: design patterns, refactoring, automated testing, CI/CD and code review.
+Hands-on experience in Python and SQL; Scala, Java or Go is a plus.
+Very strong SQL, with experience in query optimization and data modeling.
+Good hands-on experience in data modeling, such as Kimball dimensional modeling, and applying it to solve business analytics requirements.
+Hands-on experience with lakehouse or warehouse technologies such as Apache Iceberg, Parquet, Spark on EMR, Trino, Redshift, BigQuery or Snowflake.
+Experience with orchestration and transformation tools, particularly Airflow and dbt.
+Experience building streaming jobs (e.g. Kafka connectors) and being able to debug and troubleshoot them.
+Experience building and operating data applications on AWS, including infrastructure-as-code (e.g. Terraform).
+Hands-on experience with Kubernetes to run batch and streaming jobs.
+Strong communication skills: able to explain technical choices to engineers and their business value to non-technical stakeholders.
+Preferred Qualifications
+Experience with metadata and lineage tools (e.g. DataHub) and data quality frameworks.
+Experience with Reverse ETL (e.g. Census), experimentation platforms (e.g. Statsig) or BI tools (e.g. Looker).
+Knowledge of AWS-native data stacks, specifically Apache Iceberg, dbt, Airflow and EMR/EKS.
+Experience with domain-oriented data ownership or data mesh models.
+Understanding of FinOps and cloud cost optimization for large-scale data environments.
+Experience preparing data for ML use cases such as recommendations, churn prediction or personalization.
+Experience automating workflows and a willingness to use agentic AI to automate repeatable tasks.
+Rakuten provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type. Rakuten considers applicants for employment without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender, gender identity or expression, or any other characteristic protected by federal, state, provincial or local laws.
+Five Principles for Success
+Our worldwide practices describe specific behaviors that make Rakuten unique and united across the world. We expect Rakuten employees to model these 5 Shugi Principles of Success.
+Always improve, Always Advance - Only be satisfied with complete success - Kaizen
+Passionately Professional - Take an uncompromising approach to your work and be determined to be the best
+Hypothesize - Practice - Validate – Shikumika - Use the Rakuten Cycle to succeed in unknown territory
+Maximize Customer Satisfaction - The greatest satisfaction for our teams is seeing their customers smile
+Speed!! Speed!! Speed!! - Always be conscious of time - take charge, set clear goals, and engage your team

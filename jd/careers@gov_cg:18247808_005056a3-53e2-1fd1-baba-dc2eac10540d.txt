@@ -1,0 +1,25 @@
+What the role is:
+ You will lead the design and delivery of data and artificial-intelligence products that improve oversight and decision-making for Singapore’s public transport system. The initial portfolio includes a common bus-domain intelligence platform, senior-management dashboards, large-language-model-enabled assistants and the shared data foundations needed to support these capabilities safely and reliably. This is a senior hands-on role that combines data-product leadership with sufficient technical depth to guide architecture, engineering and delivery quality. 
+ What you will be working on:
+ Lead the product and technical roadmap for management dashboards, operational analytics and large-language-model-enabled assistants.
+ Translate management and operational questions into measurable data products, acceptance criteria and phased releases.
+ Lead data-readiness assessments covering source availability, ownership, definitions, quality, timeliness, sensitivity, access, lineage and update frequency.
+ Establish data dictionaries, common measures, quality checks and controlled access so dashboards and artificial-intelligence products use trusted sources.
+ Guide the design of data pipelines, analytical models, semantic layers, dashboards, APIs, retrieval and agent orchestration.
+ Define evaluation and safeguards for large language models, including source-grounded answers, traceability, human review, access control and output-quality monitoring.
+ Lead or review prototypes and minimum viable products and determine what is required to operationalise successful capabilities.
+ Represent LTA in technical discussions with GovTech, platform teams, system owners and industry partners.
+ Build engineering culture and standards through design reviews, mentoring and knowledge transfer.
+ Monitor service performance, data quality, model behaviour, adoption and realised benefits after release.
+ Perform other duties as assigned by the Reporting Officer to support the division’s priorities and organisational needs.
+ What we are looking for:
+ Knowledge in computer science, data engineering, artificial intelligence, information systems, mathematics or statistics.
+ At least 6 years of relevant experience in data engineering, data products, analytics platforms, machine learning or artificial-intelligence-enabled applications.
+ Strong hands-on understanding of data pipelines, SQL, analytical modelling, data quality, metadata, lineage, access control and cloud data platforms.
+ Experience delivering management dashboards, operational analytics or data products used for real decisions.
+ Practical understanding of large language models, retrieval-augmented generation, enterprise search or agent-based solutions, including evaluation, grounding, security and human oversight.
+ Ability to translate broad questions into achievable product scope, data requirements and delivery plans.
+ Strong written and verbal communication and ability to lead technical contributors across organisational boundaries.
+ About Land Transport Authority
+ The Land Transport Authority (LTA) is a statutory board under Ministry of Transport that spearheads land transport developments in Singapore. We are seeking dynamic, energetic, highly motivated, passionate and qualified professionals to join us.
+Many opportunities & challenges await those who are keen on an exciting career to realise our commitment to envision & implement an integrated transport system.

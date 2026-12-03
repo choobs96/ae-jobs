@@ -1,0 +1,54 @@
+An empowering career at Singtel begins with a Hello. Our purpose, to Empower Every Generation, connects people to the possibilities they need to excel. Every "hello" at Singtel opens doors to new initiatives, growth, and BIG possibilities that takes your career to new heights. So, when you say hello to us, you are really empowered to say…“Hello BIG Possibilities”. 
+ Singtel is where Technology meets Purpose. 
+ We're building an AI-first telco for the future—connecting people, businesses and communities through trusted networks, intelligent digital services and next-generation technology. 
+ From transforming everyday experiences in mobile, broadband, entertainment and lifestyle services to enabling enterprises with AI, 5G+, cloud, cybersecurity, data centres and digital platforms, we create the technology that powers how millions live, work and connect. 
+ At Singtel, your work creates real impact. You'll solve meaningful challenges, shape critical digital infrastructure and help build secure, resilient and AI-enabled solutions that serve businesses, digital ecosystems and communities across the globe. 
+ This is where BIG Possibilities become reality. Whether you're engineering intelligent networks, advancing sovereign AI cloud platforms, strengthening cybersecurity, designing seamless customer experiences or driving sustainable innovation, you'll be part of teams shaping the future of technology. 
+ Backed by decades of expertise and driven by a culture of continuous learning and innovation, Singtel offers the scale, opportunities and support to help you grow your career while making a difference where it matters most. 
+ Be Part of Something BIG!  
+ We are seeking an experienced SAP SuccessFactors Data Migration Specialist to support the migration from SAP SuccessFactors to Oracle Fusion Cloud HCM as part of our Group-wide HR technology transformation programme. 
+ The role will provide hands-on technical expertise across data extraction, transformation, validation, reconciliation and integration troubleshooting, working closely with HR functional teams, IT integration teams and implementation partners. 
+ The successful candidate should have strong technical knowledge of SAP SuccessFactors Employee Central (EC), Foundation Objects, Metadata Framework (MDF) and Integration Center, complemented by practical experience in HR data migration and system integration. 
+ This is a hands-on technical delivery role , requiring strong analytical and problem-solving capabilities, the ability to investigate complex data and integration issues independently, and the flexibility to support multiple migration cycles through testing, dry runs and production cutover. 
+ How You will Make An Impact: 
+ 1. SAP SuccessFactors Data Extraction & Integration 
+ Analyse SAP SuccessFactors EC data structures, Foundation Objects, MDF objects, relationships and dependencies to support migration requirements. 
+ Support the design, execution, analysis and troubleshooting of data extracts from SAP SuccessFactors. 
+ Leverage SAP SuccessFactors Integration Center and relevant APIs to investigate extraction requirements, data availability and technical issues. 
+ Work closely with IT integration teams responsible for SAP Cloud Integration (CPI) extraction processes to investigate and resolve extraction or integration defects. 
+ Identify and address issues involving data structures, mappings, field availability, effective dating, record completeness and extraction logic. 
+ 2. Data Migration, Transformation & Validation 
+ Support end-to-end migration activities from SAP SuccessFactors to Oracle Fusion Cloud HCM. 
+ Analyse source-to-target data mappings, transformation rules and data dependencies. 
+ Support data profiling, cleansing, transformation and validation to ensure accuracy, consistency and completeness. 
+ Identify and investigate data quality issues, transformation discrepancies and mapping defects. 
+ Collaborate with functional and technical teams to resolve migration-related issues and improve data readiness. 
+ 3. Data Reconciliation & Defect Management 
+ Perform detailed reconciliation between source extracts, transformed datasets and Oracle Fusion HCM migration outputs. 
+ Develop and execute validation checks to identify missing records, inconsistent values, duplicates and other data discrepancies. 
+ Investigate migration defects, perform root-cause analysis and coordinate resolution with relevant stakeholders. 
+ Support defect tracking, resolution validation and regression testing across migration cycles. 
+ Prepare reconciliation findings, issue summaries and supporting documentation for migration readiness assessments. 
+ 4. Migration Testing, Dry Runs & Cutover 
+ Provide hands-on execution support across migration cycles, including PB2, User Acceptance Testing (UAT), dry runs and production cutover. 
+ Support migration testing, data validation, reconciliation and defect resolution within programme timelines. 
+ Assist with migration readiness activities, issue tracking and cutover preparation. 
+ Work with cross-functional teams to identify and resolve critical data and integration issues during time-sensitive migration activities. 
+ 5. Technical Collaboration & Knowledge Transfer 
+ Act as a technical bridge between HR business stakeholders, SAP SuccessFactors specialists, IT integration teams and Oracle implementation partners. 
+ Translate functional data requirements into technical extraction, mapping and validation considerations. 
+ Document extraction logic, transformation rules, validation approaches, reconciliation procedures and known technical issues. 
+ Support knowledge transfer and cross-skilling within the Data Migration workstream to strengthen team resilience and reduce reliance on individual subject-matter experts. 
+ Skills for Success: 
+ Hands-on experience with SAP SuccessFactors Employee Central (EC) , including Foundation Objects, MDF objects, data models and effective-dated records. 
+ Strong practical experience with SAP SuccessFactors Integration Center , including configuration, execution, monitoring and troubleshooting of data extracts. 
+ Proven experience supporting complex HR system data migrations, including extraction, transformation, validation and reconciliation. 
+ Good understanding of system integration concepts, data interfaces, APIs, file-based integrations and data mapping. 
+ Strong data analysis skills, including the ability to investigate complex data discrepancies and perform root-cause analysis. 
+ Proficiency in Excel and data manipulation techniques; experience with SQL or other data analysis tools is highly desirable. 
+ Experience supporting system integration testing, UAT, migration rehearsals or production cutover activities. 
+ Ability to work independently, manage competing priorities and resolve technical issues in a fast-paced programme environment. 
+ Strong communication and stakeholder management skills, with the ability to engage both business and technical teams. 
+ Are you ready to say hello to BIG Possibilities? 
+ Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact. 
+ Apply now »
