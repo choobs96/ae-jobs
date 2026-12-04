@@ -1,0 +1,48 @@
+BUILD MARKETS. SHAPE ECONOMIES. 
+ At SGX Group, we create markets. We turn ideas into products and expand access to new opportunities. We are building the future of the exchange in-house: from architecture and platforms to the critical systems that power markets. The biggest decisions are still open to people who join us now.
+ The opportunity 
+ As Technical Product Owner Lead for Data + AI, you will own the product vision, strategy and roadmap for SGX Group's data and AI capabilities. You will build and lead a combined team that takes initiatives from problem definition to production outcome, working closely with the Business, Engineering, Data, Security, Risk and vendors, and drive decisions rather than escalate them. 
+ The role has two connected mandates: leading the data product portfolio, and taking AI use cases from idea to production while helping build the AI infrastructure, governance, controls and guardrails that let SGX move quickly while staying secure. You will combine strong product judgement, enough technical depth to earn the trust of senior engineers, and the executive presence to influence leadership, regulators and vendors. Product and SDLC practices are still evolving as AI changes how discovery and specification are done, so this role suits someone who wants to shape both the work and the practice around it. 
+ The Data + AI Technical Product Owner team  
+ The Technical Product Owner function connects business problems with technical delivery. We are bringing the Data and AI Technical Product Owner teams together into one team, so that data foundations, AI use cases and AI enablement are planned and delivered as a single portfolio. The team works across product, engineering, data, risk, security and external vendors to define outcomes, shape scope, and give delivery teams the clarity they need to act. 
+ The next phase is about strengthening evidence-based product decisions, measurable outcomes and continuous discovery. It also covers moving AI from experimentation to production safely and repeatably, and using AI to test ideas before engineering invests heavily. 
+ You will report to a senior Technology leader and work as a peer partner to business heads, engineering leads and control functions.  
+ What you will do 
+ Set the strategy and outcomes  
+ Own the Data + AI product strategy and roadmap, with north-star metrics and KPIs agreed with the Business and made observable by engineering and data teams. 
+ Prioritise on evidence of user impact and business value, making trade-offs explicit across scope, timeline, resources, build versus buy, and quick win versus durable fix. 
+ Shape vendor roadmaps to support SGX Group’s ambitions rather than accepting the product as given, and represent Data + AI in executive forums and with regulators and auditors. 
+ Lead the data product portfolio  
+ Build a deep understanding of the products in your domain, including index products, covering user experience, technical architecture and data flows, and set the long-term data technology roadmap. 
+ Own the end-to-end view of data flows and pipelines with engineering and data teams, covering data platforms, contracts, models, quality and governance. 
+ Take AI use cases from idea to production  
+ Work with business stakeholders to identify, shape and prioritise AI use cases, using a repeatable framework to tier and resource requests and turn ambiguous demand into validated use cases. 
+ Lead cross-functional teams to design and move AI solutions (LLM, agentic and intelligent automation) from concept to production at scale, using AI agents and rapid prototyping to validate ideas before engineering invests and AI-ready datasets to make them work. 
+ Build the AI foundations: infrastructure, governance, controls and guardrails 
+ Work with Technology, Security, Data, Risk, Legal and Compliance teams to build the AI infrastructure and platform capabilities that make it quick and safe to build, test and deploy AI at SGX. 
+ Define and operate the AI governance framework, including use-case intake, risk tiering, approval gates, monitoring and human-in-the-loop requirements, with controls and guardrails embedded in platforms and workflows so they are observable, auditable and automated. 
+ Keep SGX aligned with evolving AI regulation and recognised risk frameworks, and enable teams to use approved AI tools safely through reusable workflows and training. 
+ Build the team and the practice  
+ Grow and lead a lean and effective team of Technical Product Owners by setting clear priorities, developing talent and holding the team accountable for outcomes. 
+ Strengthen product and SDLC practice across the organisation, including the use of AI in discovery, prototyping and delivery, align the toolset across TPO domains, and build consensus around priorities, trade-offs and uncertainty. 
+ What we are looking for 
+ Essentials  
+ Typically 15 or more years of experience across product management, product ownership, engineering, data or related roles, with significant and senior product responsibility.  
+ Proven track record leading complex products and multi-disciplinary teams at scale, with accountability for outcomes rather than backlog administration. 
+ Strong product judgement: sharp problem framing, disciplined scope, evidence-based prioritisation, and comfort making decisions under ambiguity. 
+ Technical fluency, including the ability to read code, reason about APIs, data flows and architecture, and evaluate engineering trade-offs with senior technical teams. 
+ Strong data know-how, specifically in designing, mapping and optimising end-to-end data flows and pipelines, with experience of data platforms, data contracts, data models, governance frameworks, analytics and data-driven product decision making. 
+ Demonstrated experience taking AI products or use cases, including LLM, agentic or machine learning solutions, from concept to production, and hands-on experience using AI agents to prototype, specify or validate ideas. 
+ Working knowledge of AI infrastructure, governance and risk, including model lifecycle management, monitoring, security, human oversight and guardrails, and the ability to turn regulatory requirements into practical controls and operating models. 
+ Executive-level communication and stakeholder leadership across business, technology, risk and control functions, including in regulated and multi-stakeholder environments, with the ability to influence senior decision makers and operate through influence as well as authority. 
+ What may set you apart  
+ You have owned products against commercial, customer or operational outcomes, not only delivery milestones. 
+ You have built or scaled an enterprise AI capability, including governance, platform and enablement, in a regulated industry. 
+ You bring experience in capital markets, market infrastructure, data platforms or trading platforms, or in another regulated financial services setting. 
+ You have helped establish or improve product and SDLC practices in an organisation where the operating model was still maturing. 
+ A degree in a relevant field is useful. Equivalent practical experience is valued just as highly. 
+ Why this role matters  
+ You will work on data and AI capabilities inside critical market infrastructure, where product decisions have direct consequences for the business, its customers and the markets it serves. 
+ The mandate goes beyond managing a backlog. You will shape how SGX adopts AI, how outcomes are measured, and how business and Technology make decisions together, building a combined Data + AI team that changes how products move from idea to production. 
+ About SGX Group 
+ SGX Group is one of the world's most trusted international marketplaces, known for its stability and openness. Anchored in Singapore, we enable price discovery, capital formation and risk management across asset classes, supported by resilient infrastructure and robust clearing. We convene issuers, investors and intermediaries to create and grow markets that stand the test of time. Find out more at www.SGXGroup.com .
