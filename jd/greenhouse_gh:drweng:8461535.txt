@@ -1,0 +1,20 @@
+DRW is looking for a Software Engineer to join the Commodities trading group to build data pipelines for the ingestion and analysis of datasets. The role entails working closely with senior data engineers and key stakeholders across both green field and established projects. Initially it will be focused on getting data to our analysts, with  opportunities to help design and build the core data infrastructure used across the group as your experience grows.
+ How you will make an impact…
+ Build and operate reliable Python data pipelines that ingest structured and unstructured data for trading, research and analytics
+ core data ingestion and support work, contribute to complementary engineering initiatives across areas such as data quality, data modelling, databases and Kubernetes.
+ Work directly with researchers to understand their needs and develop bespoke data and analysis solutions
+ Contribute to the design and evolution of both legacy and greenfield systems within a small team of experienced engineers
+ What you bring to the team…
+ A bachelor’s or master’s in a numeric degree or related field, graduating between December 2026 and August 2027.
+ Knowledge and experience with:
+ Relational databases (postgres preferred)
+ Pandas
+ Data engineering
+ Exhibit excellent software development skills in Python and a deep curiosity to learn and absorb new technologies quickly
+ Strong verbal and written communication skills
+ DRW is a diversified trading firm with over 3 decades of experience bringing sophisticated technology and exceptional people together to operate in markets around the world.  We value autonomy and the ability to quickly pivot to capture opportunities, so we operate using our own capital and trading at our own risk. 
+ Headquartered in Chicago with offices throughout the U.S., Canada, Europe, and Asia, we trade a variety of asset classes including Fixed Income, ETFs, Equities, FX, Commodities and Energy across all major global markets. We have also leveraged our expertise and technology to expand into three non-traditional strategies: real estate, venture capital and cryptoassets. 
+ We operate with respect, curiosity and open minds. The people who thrive here share our belief that it’s not just what we do that matters–it's how we do it.  DRW is a place of high expectations, integrity, innovation and a willingness to challenge consensus.
+ For more information about DRW's processing activities and our use of job applicants' data, please view our Privacy Notice at https://drw.com/privacy-notice . 
+ California residents, please review the California Privacy Notice for information about certain legal rights at  https://drw.com/california-privacy-notice . 
+ #LI-LT2

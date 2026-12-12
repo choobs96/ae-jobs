@@ -1,0 +1,46 @@
+Singtel is where Technology meets Purpose. 
+ We're building an AI-first telco for the future—connecting people, businesses and communities through trusted networks, intelligent digital services and next-generation technology. 
+ From transforming everyday experiences in mobile, broadband, entertainment and lifestyle services to enabling enterprises with AI, 5G+, cloud, cybersecurity, data centres and digital platforms, we create the technology that powers how millions live, work and connect. 
+ At Singtel, your work creates real impact. You'll solve meaningful challenges, shape critical digital infrastructure and help build secure, resilient and AI-enabled solutions that serve businesses, digital ecosystems and communities across the globe. 
+ This is where BIG Possibilities become reality. Whether you're engineering intelligent networks, advancing sovereign AI cloud platforms, strengthening cybersecurity, designing seamless customer experiences or driving sustainable innovation, you'll be part of teams shaping the future of technology. 
+ Backed by decades of expertise and driven by a culture of continuous learning and innovation, Singtel offers the scale, opportunities and support to help you grow your career while making a difference where it matters most. 
+ Be a Part of Something BIG! 
+ As a Data Engineer, you will be responsible for developing and enhancing big data solutions for real-time and batch processing of large telecommunications datasets, building on-premises and cloud data pipelines, high-throughput data APIs and data-driven web applications, and collaborating with Service Delivery and Operations teams to support data engineering, machine learning engineering, DevOps and DataOps.
+ How You will Make An Impact: 
+ Data Pipelines and Applications 
+ Develop new and enhance existing data pipelines on big data platforms, including Hadoop, MapR or equivalent technologies, for streaming and batch datasets.
+ Build and improve data applications using Apache Airflow, Python, Spark, PySpark, Scala, Java, SQL and relevant open-source technologies.
+ Design and build data APIs for high-throughput processing and develop web applications that consume data from OLAP databases or APIs.
+ Develop front-end dashboards and integrate them with back-end services using frameworks such as React, Angular, Django, FastAPI and Spring Boot.
+ Platform Engineering and Operational Support 
+ Collaborate with Service Delivery and Operations teams to select and deploy suitable technologies, including Kafka/Confluent for streaming, Grafana/Kibana for dashboards and Prometheus for alert monitoring.
+ Enhance data lake capabilities to support Data Engineering, DevOps and DataOps processes.
+ Troubleshoot application issues encountered by project and operations teams and support timely resolution of competing technical and data priorities.
+ Optimise, test and improve tooling, data quality and efficiency across the data lake and streaming platforms.
+ Data Governance, Security and Innovation 
+ Manage metadata and data assets, implement data security controls and apply relevant information security standards and user access controls.
+ Conduct research and development and proofs of concept for new data solutions, including emerging data and AI technologies.
+ Apply development best practices, frameworks and reusable components; recommend improvements in data engineering, machine learning engineering and streaming applications, seeking Team Lead approval for new proposals and major baseline design changes.
+ Use analytics to understand data and derive insights, while developing capabilities in predictive and prescriptive analysis.
+ Stakeholder Collaboration and Delivery 
+ Work with business, technical, project management and operations stakeholders to design and implement solutions, manage differing priorities and obtain user and stakeholder acceptance.
+ Identify and address operational and organisational constraints that may affect project delivery.
+ Explain technical concepts and algorithms to technical and non-technical stakeholders.
+ Skills for Success: 
+ Bachelor’s Degree in Computer Science, Mathematics, Data Analytics or a related field.
+ Experience with open-source data engineering tools such as Apache Airflow and Zeppelin Notebook for exploratory data analysis.
+ Basic proficiency with Microsoft Excel, Word and PowerPoint.
+ Good interpersonal skills, critical thinking, teamwork, self-direction and ability to learn new technologies.
+ Good technical writing, communication and presentation skills in English.
+ Good To Have: 
+ Certification in Data Engineering or Business Analytics.
+ Experience in big data management, metadata management and data cataloguing.
+ Experience with cloud platforms such as Microsoft Azure and Databricks.
+ Hands-on experience with Apache open-source technologies.
+ Hands-on programming experience in Python, PySpark, SQL, NoSQL and kSQL.
+ Knowledge of ICT trends, data communications and infocommunications technology developments.
+ Business acumen and analytical skills to engage internal business teams and external customers in delivering solutions.
+ Are you ready to say hello to BIG Possibilities? 
+ Join Singtel to shape what's next and accelerate your career through meaningful work, continuous learning, and real impact. 
+ Take the leap with Singtel to shape what’s next and accelerate your growth. 
+ Apply now »

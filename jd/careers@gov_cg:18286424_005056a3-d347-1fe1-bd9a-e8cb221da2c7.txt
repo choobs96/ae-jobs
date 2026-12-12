@@ -1,0 +1,42 @@
+What the role is:
+ You will be part of the Data Operations & Engineering department, supporting the development, maintenance and continuous improvement of data pipelines, analytical solutions and operational processes that underpin the organisation's data and analytics capabilities.
+You will work closely with data engineers, data scientists, analysts and technology teams to develop reliable and scalable data solutions, automate manual processes and ensure that data is readily available and fit for analytical and business use.
+The role offers opportunities to work across different tourism data domains, cloud-based data platforms and emerging technologies, while contributing to the development of a more robust, efficient and sustainable data and analytics ecosystem. 
+ What you will be working on:
+ Main responsibilities:  
+ Develop, deploy, maintain and optimise data pipelines and workflows for the ingestion, integration, transformation and processing of structured and unstructured data from multiple sources, ensuring that datasets are reliable and fit for downstream analytical and reporting needs. 
+ Develop and enhance analytics-ready datasets, data models and workflows to support statistical analysis, dashboards, reporting and other business applications. 
+ Implement and automate data quality checks, validation processes and monitoring mechanisms to ensure data accuracy, completeness, consistency and timeliness. 
+ Support day-to-day data operations, including monitoring pipeline performance, troubleshooting technical and data-related issues, conducting root cause analysis and implementing sustainable solutions to minimise operational disruptions. 
+ Work closely with data scientists and analysts to support the deployment, monitoring and maintenance of analytical and machine learning models in production environments. 
+ Contribute to the development and enhancement of cloud-based data solutions, leveraging appropriate engineering, DataOps and DevOps practices to improve processing and operational efficiency, scalability, reliability and resource utilisation. 
+ Collaborate with business and technology teams to understand data and analytical requirements, translate them into practical technical solutions, and support system enhancements, testing and implementation. 
+ Maintain clear technical documentation, adopt good engineering practices and actively share knowledge to strengthen operational continuity and the team's collective technical capabilities. 
+ What we are looking for:
+ Job requirements:  
+ Trained in a quantitative or technical discipline such as Computer Science, Computer Engineering, Data Engineering, Data Science, Information Systems, Applied Mathematics, Statistics or a related discipline. 
+ At least 2 to 4 years of relevant work experience in data engineering, analytics engineering, data analytics or related technical roles, with demonstrable experience in developing and maintaining data pipelines and workflows. 
+ Strong proficiency in SQL and Python, with hands-on experience in data manipulation, transformation, integration and automation. Familiarity with R would be advantageous. 
+ Experience working with structured and/or unstructured datasets, with a good understanding of database technologies, data warehousing and data modelling principles. 
+ Experience in developing and maintaining data pipelines, ETL/ELT processes, data models and analytics-ready datasets. Experience in deploying data pipelines from development to production environments would be advantageous. 
+ Familiarity with cloud-based data platforms, preferably Amazon Web Services (AWS), and relevant data processing, storage and workflow orchestration tools. 
+ Good understanding of data quality management, with the ability to develop automated validation checks, identify data anomalies and troubleshoot data-related issues. 
+ Familiarity with software engineering practices, including version control, code testing, technical documentation and deployment processes. Experience with DataOps, DevOps and continuous integration and deployment (CI/CD) practices would be advantageous. 
+ Familiarity with data visualisation tools and the development or maintenance of datasets supporting dashboards and reporting applications would be advantageous. 
+ Exposure to machine learning workflows, model deployment and MLOps practices would be advantageous. 
+ Strong analytical and problem-solving skills, with an eye for detail and the ability to investigate technical issues independently, identify root causes, assess downstream implications and develop practical and sustainable solutions. 
+ Good business orientation, with the ability to understand the underlying business and analytical needs and translate them into fit-for-purpose technical solutions. 
+ Strong sense of ownership and accountability, with the ability to manage work commitments, communicate progress proactively and escalate issues in a timely manner. 
+ Good command of written and spoken English, with strong communication and interpersonal skills and the ability to explain technical concepts, issues and solutions clearly to both technical and non-technical audiences. 
+ Able to work effectively with cross-functional teams in a fast-paced and dynamic environment, manage competing priorities and deliver quality outcomes under pressure and tight timelines. 
+ Resourceful, adaptable and committed to continuous learning, with a willingness to explore new technologies, share knowledge and contribute beyond immediate areas of responsibility. 
+ About Singapore Tourism Board
+ The Singapore Tourism Board (STB) is the lead development agency for tourism, one of Singapore’s key economic sectors. Together with industry partners and the community, we shape a dynamic Singapore tourism landscape. We bring the Passion Made Possible brand to life by differentiating Singapore as a vibrant destination that inspires people to share and deepen their passions. Our success comes from working as one STB team in an environment of trust, openness, fun and care.
+What can you expect as part of #TeamSTB?
+• Professional and Personal development: We provide structured training and initiatives aimed at equipping you with a well-rounded set of competencies to excel in your career.
+• Staff benefits: We offer flexible work arrangement, family care leave and wellness programmes to enable you to achieve a healthy level of work-life effectiveness. 
+Award-winning Workplace
+• Public Sector Employer of Choice: (2nd) 2014, 2nd (2015) and 1st (2016)
+• Singapore's Top 100 Leading Graduate Employers: Winner - Hospitality, Leisure, and Tourism Sector (2021)
+• NS Mark (Gold) Accreditation
+For more information on STB, please visit https://www.stb.gov.sg.
