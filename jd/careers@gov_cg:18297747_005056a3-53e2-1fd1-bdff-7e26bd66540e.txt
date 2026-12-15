@@ -1,0 +1,54 @@
+What the role is:
+ We are looking for a senior, hands-on Data Engineer to build and implement a trusted investment data platform that supports portfolio managers in making investment decisions. You will personally develop, test, deploy and improve production-grade data pipelines, warehouse structures, reconciliation controls and data services, with a focus on accuracy, timeliness, reliability and maintainability.
+You will join at the start of the build phase, as part of a four-person delivery team with the Data Product Manager, the Senior Investment Data Business Analyst and the Lead Data Architect. You will implement three unified data layers against confirmed user stories and approved designs: portfolio holdings; structured market and economic data; and unstructured research, news and sell-side content. Together, these layers will enable AI-assisted investment decision support. 
+ What you will be working on:
+ Key responsibilities include: 
+ Data ingestion, integration and transformation 
+ Build and maintain automated ETL/ELT pipelines to ingest investment data from SimCorp Dimension, market and reference data vendors, custodians and other approved internal and external sources, using batch, API or file-based interfaces as appropriate
+ Profile source datasets, implement source-to-target mappings, standardise identifiers and formats, and handle schema changes, missing data, late-arriving records and source corrections without compromising data integrity
+ Implement incremental processing, dependency management, scheduling, retries, controlled re-runs and historical backfills to support reliable data delivery and efficient onboarding of additional data sources
+ Data warehouse implementation and data modelling 
+ Build and deploy database schemas, tables, views and reusable transformation logic from the approved logical and physical models for holdings, transactions, security/reference data, valuations, pricing, benchmarks and other prioritised investment domains
+ Implement historical and as-of views, effective-dated reference data, portfolio hierarchies and entity mappings to support consistent analysis across portfolios and the investment and accounting books of record (IBOR/ABOR)
+ Build reusable, governed datasets and interfaces for investment analytics and the initial AI-assisted market surveillance and investment strategy use cases; tune queries, storage and processing for agreed performance, scalability and cost objectives
+ Unstructured data and AI-ready data services 
+ Build ingestion and processing pipelines for approved research, news, sell-side reports and internal knowledge assets, handling different document formats and preserving source, publication time, document structure and version information, and load them into the agreed data store
+ Implement metadata enrichment, classification and entity-linkage rules that connect research and market information with securities, portfolios and exposures, in accordance with the approved data design
+ Implement approved document extraction, indexing and data-side retrieval components, including vector or hybrid search where required; expose governed structured and unstructured data services for AI-assisted use cases, preserving source attribution, access rights and traceability
+ Data quality, reconciliation and governance 
+ Implement automated checks for completeness, accuracy, consistency, timeliness and duplicate records, and develop reconciliation routines across source systems, custodians and curated datasets using agreed matching rules and tolerances
+ Build exception handling and reporting to identify, investigate and resolve reconciliation breaks and stale or incomplete data with the Senior Investment Data Business Analyst and data owners; retain auditable records of corrections and reprocessing
+ Instrument pipelines to measure data freshness and coverage, contributing to the product target of portfolio holdings data, and report results against the agreed target
+ Apply the approved platform controls for access, encryption, credentials, audit logging and retention, and capture technical lineage and metadata, in line with approved governance, data classification, vendor entitlements, MAS technology standards and Whole of Government compliance requirements
+ Engineering quality, deployment and operational readiness 
+ Write maintainable, version-controlled code and automated unit, integration, data-quality and regression tests; participate in design and code reviews and implement automated build and deployment processes using approved CI/CD practices
+ Implement pipeline monitoring, alerting and run-level diagnostics; design for safe recovery and reprocessing, and investigate incidents and performance issues through root-cause analysis
+ Maintain implementation documentation, data mappings, pipeline dependencies, and operational runbooks; work with infrastructure and security teams to establish production readiness and operational support
+ Collaboration and incremental delivery 
+ Translate approved designs and user stories into implementable increments with the Lead Data Architect and Senior Investment Data Business Analyst; surface design gaps and delivery trade-offs early
+ Estimate engineering effort, demonstrate working capabilities and resolve defects with the Data Product Manager, data owners and consuming teams against agreed acceptance criteria
+ What we are looking for:
+ Must have 
+ At least 6 years of hands-on data engineering or data-intensive software engineering experience, or equivalent demonstrable depth
+ Strong SQL and Python skills for complex transformations, query optimisation, testable code and production debugging
+ Hands-on experience implementing relational and dimensional models, ETL/ELT, incremental loads, historical data and mappings across multiple structured or semi-structured sources
+ Hands-on experience ingesting and processing unstructured documents (e.g. parsing, extraction and metadata enrichment) and building indexing or search over them for retrieval; vector or hybrid search experience is an advantage
+ Hands-on experience with the following enterprise relational databases (Oracle preferred), a modern warehouse or lakehouse (e.g. Snowflake, Databricks, Redshift) or workflow orchestration (e.g. Airflow, Control-M)
+ Experience implementing data quality, reconciliation, lineage and exception handling for critical datasets; practical understanding of financial data (positions, trades, prices and reference data), as-of dates and freshness
+ Experience with Git, automated testing, CI/CD, controlled releases, monitoring and production troubleshooting in a regulated or comparable control-intensive environment
+ Ability to work independently, translate designs into working solutions and communicate technical issues and data limitations clearly to stakeholders
+ Good to have 
+ Experience delivering investment data solutions in asset management, institutional investment, capital markets or other financial services, including multi-asset holdings and IBOR/ABOR or custodian reconciliations
+ Experience with SimCorp Dimension / SimCorp One, BlackRock Aladdin or comparable investment platforms, and market/reference or economic data providers such as Bloomberg, LSEG or Macrobond
+ Experience with cloud data services (AWS or Azure), transformation framework (e.g. Spark, dbt), messaging or change data capture
+ Experience with document parsing, OCR, metadata enrichment, semantic chunking, embeddings, vector databases or hybrid retrieval for AI-ready data platforms
+ Experience with containerised deployments (Docker/Kubernetes), or data catalogue and observability tooling
+ Personal attributes 
+ Takes ownership of implementation and delivery quality, and remains hands-on from development to production
+ Pays close attention to data correctness, traceability and operational reliability; challenges questionable data and surfaces risks early
+ Balances sound engineering practices with pragmatic delivery; builds trust with investment and technical specialists
+ This position will be a 3-year contract. All applicants will be notified on whether they are shortlisted or not within 4 weeks of the closing date of this job posting.
+ You will be working in a fast-paced environment that would require the ability to manage multiple priorities and needs of stakeholders, as well as the agility to respond to changes and developments.
+ As part of the shortlisting process for this role, you may be required to complete a medical declaration and/or undergo further assessment.
+ About Monetary Authority of Singapore
+ MAS is the central bank of Singapore. Our mission is to promote sustained non-inflationary economic growth, and a sound and progressive financial centre.
