@@ -1,0 +1,41 @@
+What the role is:
+ HTX is Singapore's Science and Technology agency that brings together diverse scientific and engineering capabilities to develop transformative, operationally ready solutions for public safety. As a statutory board under the Ministry of Home Affairs, HTX works at the forefront of science and technology to empower the Home Team with cutting-edge capabilities. Guided by our mission to amplify, augment and accelerate the Home Team's advantage, we are committed to keeping Singapore the safest place on planet Earth.
+From data to decisions, from insight to action — we harness data, AI and technology for public safety. By applying data science, AI, and engineering, we build enterprise data and exchange platforms, innovative products, and sensor-driven systems that transform complexity into situational awareness for the Home Team, safeguarding our nation’s future.
+The Engineer / Lead Engineer is a hands-on individual-contributor engineer proficient in Data Engineering, responsible for developing and operating the most complex and critical secure, scalable and production-grade AI and data solutions for HTX and the Home Team.
+The role will contribute to the development of AI agents for intelligent data-engineering capabilities that improve how data is discovered, integrated, governed, transformed and consumed. The job holder will independently develop and deliver complex components and features end to end across AI engineering and data engineering, working within the architecture and technical direction set by the Technical Leaders.
+ What you will be working on:
+ • Build core AI agent components for data engineering: data discovery, metadata enrichment, pipeline generation, data-quality analysis, issue diagnosis and workflow automation.
+• Apply patterns for agent orchestration, tool use, structured outputs, retrieval-augmented generation, context management and enterprise integration.
+• Ground agents in authoritative data, with access controls, validation, guardrails and human oversight.
+• Design and run agent evaluations (task completion, accuracy, reliability, safety, latency, cost) and implement monitoring and traceability of decisions, tool calls and failures.
+• Recommend when to use deterministic software or workflow automation instead of, or alongside, generative AI.
+• Build scalable data pipelines and integration services for AI and analytics, integrating structured, semi-structured and unstructured data from enterprise sources, including critical ones, using batch, streaming, event-driven and API-based patterns.
+• Ensure data products are discoverable, trustworthy, well-documented and AI-ready, applying data modelling, metadata, lineage, quality, access-control and lifecycle practices.
+• Resolve difficult performance, scalability and infrastructure-utilisation issues in data processing.
+• Deliver secure and reliable AI agents that improve data-engineering and operational workflows.
+• Write clean, tested, documented code to squad standards, and set a high bar through thorough peer code review.
+• Develop production-grade APIs, backend services, user interfaces, integration components and cloud-native applications, using automated testing, CI/CD, security scanning and automated deployment.
+• Act as a technical escalation point for observability, incident response, root-cause analysis and technical-debt reduction, and maintain design decisions.
+• Manage dependencies, delivery risks and integration challenges across internal teams, vendors and partner agencies, escalating to Technical Leaders where needed.
+• Work together with other engineers through pairing, code review and knowledge sharing, and take part in technical reviews and retrospectives, advising the Technical Lead on engineering practices.
+ What we are looking for:
+ • Tertiary qualification in Computer Science, Software Engineering, Data Engineering, Information Systems or a related discipline.
+• At least 2-3 years of relevant technology experience, with substantial experience delivering enterprise-grade software, data or AI solutions.
+• Proven track record as a senior individual contributor, independently delivering complex, production-grade solutions; formal team-leadership experience is not required.
+• Delivering complex solutions from design through production operation.
+• Experience making technical decisions across software design, data platforms, AI integration and cloud infrastructure at component or feature level.
+• Experience operating in a regulated, security-sensitive or mission-critical environment would be advantageous.
+• AI and data engineering: generative AI, large language models, AI agents, tool use and workflow orchestration; retrieval-augmented generation, embeddings and vector retrieval; agent and model evaluation, guardrails, observability and human-in-the-loop controls; integration of AI models with enterprise applications and data services; data architecture, data modelling and distributed data-processing systems; batch, streaming and event-driven pipelines; data quality, metadata, lineage, governance and data-product practices
+• Software engineering: strong programming capability in Python and at least one other modern language, such as Java, C#, Go, JavaScript or TypeScript; API design, microservices, event-driven and cloud-native application design; automated testing, secure coding and design patterns; containerisation and orchestration using technologies such as Docker and Kubernetes.
+• Ability to work independently on complex, ambiguous problems with minimal supervision, while remaining hands-on in design, implementation and troubleshooting.
+• Ability to communicate complex technical concepts to product teams, operational users and senior leaders.
+• Good stakeholder-management and facilitation skills with product owners and partner teams.
+• Product and outcome orientation, with a focus on user value rather than technology adoption alone.
+• Ability to operate effectively in situations involving ambiguity, competing priorities and evolving technical requirements.
+• Commitment to engineering excellence, responsible innovation and secure delivery.
+All new hires are appointed on a two-year contract in the first instance and will be assessed and considered for permanent tenure over time, based on performance.
+As part of the shortlisting process for this role, you may be required to complete a medical declaration and/or undergo further assessment.
+All applicants will be updated on the status of their applications within 4 weeks upon closing of the advertisement. 
+#LI-HL1
+ About Home Team Science and Technology Agency (HTX)
+ HTX is the world’s first Science and Technology agency that integrates a diverse range of scientific and engineering capabilities to innovate and deliver transformative and operationally-ready solutions for homeland security. As a statutory board of the Ministry of Home Affairs and integral to the Home Team, HTX works at the forefront of science and technology to empower Singapore’s frontline of security. Our shared mission is to amplify, augment and accelerate the Home Team’s advantage and secure Singapore as the safest place on planet earth.
