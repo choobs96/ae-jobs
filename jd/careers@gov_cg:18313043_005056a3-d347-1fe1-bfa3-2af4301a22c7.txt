@@ -1,0 +1,32 @@
+What the role is:
+ You will be part of the Finance Data & Analytics (FDA) directorate, that oversees the finance data and analytics strategy to support the government’s finance and internal audit community in better decision making. You will contribute towards building a high-performance enterprise data engineering & analytics platform, create results-driven approach with data assets, and strengthen governance, optimise resource management and drive productivity within the public sector finance and internal audit community.
+ What you will be working on:
+ Your key responsibilities will include: 
+• Planning, designing and executing the data strategy for the WOG enterprise finance data analytics platform, integrating with agency’s objectives and building data as strategic assets for the agency. Including the enriching of these data assets with context and metadata to produce re-usable data products.
+• Establishing and executing data governance, driving data ownership, data traceability, data discovery, data quality, and data management to balance data accessibility and usability. Ensuring compliance with data governance policy requirements in the public sector, while promoting and embedding an agency-wide data-driven culture.
+• Overseeing data engineering & analytics architecture, across data and AI/ML technologies to drive a vision of strategic enterprise platform. Including the monitoring of emerging trends, and propose the technology roadmap for adoption and application. 
+• Architecture, engineer and manage data integration solutions to deliver data services at scale for enterprise activities. Using of modern and innovative data technologies to enable agency data users to securely and seamlessly access and consume data.
+• Partnering with leaders and executives to identify opportunities for leveraging contextualised data for enterprise BI and AI/ML projects to drive digital transformation, generate insights for decision-making, and optimise business processes.
+• Identifying opportunities for abstracting one-off data projects into re-usable data solutions and integrate such capabilities into our WOG enterprise finance data analytics platform to serve the WOG public sector finance and internal audit community.
+• Working on data & analytics related projects from end-to-end, including user requirement studies, prototyping, development, testing and deployment. Lead solutions delivery for fast-moving Agile projects with modern DevOps practises and data technologies. Work with external experts and solution architects on on-premises and cloud native technologies.
+ What we are looking for:
+ Functional/Technical Competencies 
+• Tertiary or professional qualifications in Computing, Information Systems, FinTech, Science, Technology, Engineering and Mathematics (STEM), or any related field.
+• At least 3 years’ experience in enterprise data platforms, data modelling, data engineering, data technologies, data solutions & products management, or related areas.
+• Relevant knowledge or interest in business intelligence tools, data visualisation, reporting, Agile software development & project management in data-related projects, or competency in scripting/coding language (e.g. SQL, Python or Java).
+• Relevant knowledge or interest in data architecture, management & governance concepts, business process and technology related to enterprise information assets, data quality, data lineage, and approaches related to data protection, especially in public sector context.
+• Work with cross-functional teams, including IT, legal, audit, finance and business stakeholders. Good communication skills across technical and non-technical audiences, effectively translating complex technical concepts into business terms.
+• Fresh Graduates are welcomed 
+Generic Competencies 
+• Strong Team player who can work well with stakeholders from different public agencies.
+• Willingness to provide guidance to your team members and agency partners.
+• Self-motivated to learn, demonstrating a strong passion in technology or/and finance data, and keeps up-to-date with the latest data technologies in the industry.
+• Strategic thinker and problem solver who approaches tasks with motivation and commitment. Good system design thinking, being able to structurally breakdown problems, simplifying complex problems into parts to drive overall business outcomes.
+• Ability to navigate ambiguity and manage multiple high-priority projects simultaneously.
+• Good perspective-taking skills, able to analyse issues from different agencies’ standpoints.
+• Confident communicator, with good writing, presentation and interpersonal skills that can create a consensus on action from a wide spectrum of external and internal stakeholders.
+• Analytical, resourceful and proactive, particularly in proposing alternate solutions to achieve desired outcomes.
+• Good understanding of public sector finance processes, internal audit, or regulatory compliance requirements.
+You will be notified whether you have been shortlisted within 4 weeks from the closing date of this job posting.
+ About Accountant-General's Department
+ The Accountant-General’s Department (AGD) plays an important role in making Singapore a better place through Finance. At AGD, we aim to be a future-ready leader in transforming Public Sector finance by putting finance at the heart of our decision-making. We do this through building a strong foundation in providing robust financial systems and processes that serve key stakeholders including our pensioners, vendors and the public sector. Our team of accounting professionals work at AGD and are deployed to the public agencies to deliver a wide range of financial and accounting-related services to the Public Service. Together we play a critical role in helping the Government achieve its fiscal and economic objectives through sound stewardship and governance.

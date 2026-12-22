@@ -1,0 +1,36 @@
+About AbbVie 
+ AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomorrow. We strive to have a remarkable impact on people's lives across several key therapeutic areas including immunology, oncology and neuroscience - and products and services in our Allergan Aesthetics portfolio. For more information about AbbVie, please visit us at  www.abbvie.com . Follow @abbvie on  LinkedIn,   Facebook ,  Instagram ,  X  and  YouTube.
+PURPOSE  
+ To design, develop and operate trusted data integration solutions that consolidate site IT and OT data into a unified operational data source, meeting agreed data freshness, quality, lineage and documentation requirements.
+ To own access governance for consolidated operational data, ensuring access is granted based on approved business need and reviewed periodically.
+ MAJOR RESPONSIBILITIES: 
+ Data Integration Design & Development (primary accountability) 
+ Design, build and operate data pipelines that consolidate site IT and OT data (e.g. Aveva PI, MES, INFOR scheduling, LIMS, Maximo) into a unified operational data source.
+ Use event-driven, change data capture and scheduled refresh methods based on source-system capability and business latency needs.
+ Develop, test and troubleshoot ETL/ELT pipelines for reliable, timely and reproducible data flow.
+ Monitor data quality for completeness, timeliness, conformance and reconciliation with source systems.
+ Translate stakeholder integration requirements into supportable solutions.
+ Maintain solution code and documentation so another engineer can take ownership.
+ Access Governance & Platform Administration 
+ Manage role-based access for the operational data store and integration platforms, including approvals, provisioning, revocation, service accounts and access review evidence.
+ Manage development, test and production environments for data integration solutions and control promotions between environments.
+ Support Operations users by triaging, investigating and resolving integration-related issues.
+ Identify and execute improvements to pipeline reliability, data latency and supportability, and contribute to the team's development and deployment practices.
+Education 
+ Degree in Computer Science, Information Technology, or an Engineering discipline (including Chemical, Electrical or Automation), or equivalent demonstrable experience.
+ Essential Skills, Experience, and Competencies (includes Licenses, Credentials) 
+ 6+ years of relevant industry experience, including 3+ years building and supporting production data integration pipelines; pharmaceutical or life sciences experience preferred.
+ Strong SQL and relational data modelling skills, with the ability to design schemas for frequent ingestion and historized reporting.
+ Proficiency in Python for data engineering, with routine use of version control, code review and documentation to support maintainability.
+ Practical experience building and supporting ETL/ELT pipelines, integrating via APIs, event-driven patterns, change data capture and scheduled refresh methods.
+ Demonstrated ownership of role-based access control, including role design, provisioning, revocation, periodic review and audit evidence.
+ Strong problem-solving, initiative and communication skills, including with non-technical Operations users, with the ability to collaborate across functions in an ambiguous and fast-paced environment.
+ Preferred 
+ Experience with OT and industrial data platforms such as Aveva PI or Ignition, or comparable systems.
+ Experience with event-streaming or integration tooling such as Apache Kafka or Apache NiFi.
+ Experience with cloud and pipeline platforms, preferably AWS and Dataiku, including operating a site-level data store alongside an enterprise data lake.
+ Exposure to GMP and ISA-95 manufacturing environments, including data integrity expectations such as ALCOA+, audit trails and electronic records.
+AbbVie is an equal opportunity employer and is committed to operating with integrity, driving innovation, transforming lives and serving our community.  Equal Opportunity Employer/Veterans/Disabled. 
+ US & Puerto Rico only - to learn more, visit  https://www.abbvie.com/join-us/equal-employment-opportunity-employer.html 
+ US & Puerto Rico applicants seeking a reasonable accommodation, click here to learn more:
+ https://www.abbvie.com/join-us/reasonable-accommodations.html
