@@ -1,0 +1,19 @@
+What the role is:
+ ISD confronts and addresses threats to Singapore’s internal security and stability. For over 70 years, ISD and its predecessor organisations have played a central role in countering threats such as those posed by foreign subversive elements, spies, racial and religious extremists, and terrorists. A fulfilling and rewarding career awaits those who want to join in ISD’s critical mission of keeping Singapore safe, secure and sovereign for all Singaporeans.
+You will be part of a dynamic team specializing in operating Big Data platforms and Enterprise Databases. You will have opportunities for learning and discovery of new cutting-edge techniques in this specialised domain. You will experience the lifecycle of data transformation and management.
+ What you will be working on:
+ • Manage the data infrastructure to support data analytics on SQL and Big Data technologies
+• Research, Evaluate and Implement solutions to enhance performance, availability and security of data platforms
+• Collaborate with Data Scientists, Analysts and Developers to optimise using data advance technologies.
+ What we are looking for:
+ • Applicants with no experience may apply.
+• Experience using common scripting languages like SQL or Powershell will be preferred.
+• Knowledge in technologies like Hadoop/Hive/HBase/RDBMS will be advantageous
+• Good interpersonal and communication skills
+• Strong analytical skills and able to solve or analyse problems in a systematic manner
+• Able to work both independently and in a team
+• Only Singaporeans need apply
+We wish to inform that only shortlisted candidates will be notified.
+ About MHA - Internal Security Department (ISD)
+ The Internal Security Department (ISD) confronts and addresses threats to Singapore’s internal security and stability. For over 75 years, ISD and its predecessor organisations have played a central role in countering threats such as those posed by foreign subversive elements, spies, racial and religious extremists, and terrorists.
+At the heart of our work are the collection of intelligence that enables us to size up the threats to Singapore’s internal security, and taking the executive actions necessary to overcome those threats. Every day, we collect and analyse intelligence, make impartial assessments, and take decisive action to counter the threats to Singapore’s internal security and stability, and sovereignty.
