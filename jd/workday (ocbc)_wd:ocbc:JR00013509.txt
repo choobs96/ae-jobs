@@ -1,0 +1,43 @@
+WHO WE ARE: 
+ As Singapore’s longest established bank, we have been dedicated to enabling individuals and businesses to achieve their aspirations since 1932. How? By taking the time to truly understand people. From there, we provide support, services, solutions, and career paths that meet their individual needs and desires.
+  Today, we’re on a journey of transformation. Leveraging technology and creativity to become a future-ready learning organisation. But for all that change, our strategic ambition is consistently clear and bold, which is to be Asia’s leading financial services partner for a sustainable future.
+  We invite you to build the bank of the future. Innovate the way we deliver financial services. Work in friendly, supportive teams. Build lasting value in your community. Help people grow their assets, business, and investments. Take your learning as far as you can. Or simply enjoy a vibrant, future-ready career.
+ Your Opportunity Starts Here.
+ Roles & Responsibilities
+ Real-Time Data Engineering & ETL 
+ Design and develop real-time and batch data ingestion pipelines using Kafka, Java, SQL, and ETL frameworks.
+ Implement Change Data Capture (CDC), Kafka producers/consumers, and event-driven integrations.
+ Develop reusable data ingestion, transformation, validation, and reconciliation components.
+ Optimise data pipelines for performance, scalability, reliability, and recovery.
+ Java & Web Application Development 
+ Design and develop enterprise applications using Java, Spring Boot, and RESTful APIs.
+ Build web applications, microservices, and integration services supporting enterprise data platforms.
+ Develop reusable application components and engineering frameworks.
+ PostgreSQL & Database Engineering 
+ Develop and optimise PostgreSQL database schemas, SQL queries, stored procedures, and data processing logic.
+ Implement efficient data loading, incremental updates, and high-volume data processing.
+ Support PostgreSQL-based ODS solutions and downstream data integration.
+ Automation & Engineering Excellence 
+ Develop automation tools using Java, Python, and Bash.
+ Implement CI/CD pipelines, automated testing, deployment, and operational monitoring.
+ Troubleshoot production issues, optimise application performance, and improve platform reliability.
+ Conduct code reviews, mentor junior engineers, and collaborate with cross-functional teams.
+ Why Join
+Imagine being part of a team that builds innovative digital solutions for one of Asia's leading banks. As a Software Engineer at OCBC, you'll have the opportunity to work on cutting-edge projects that transform the way we deliver financial services. You'll be part of a collaborative team that values creativity, innovation, and continuous learning.
+ What you do
+ Design, develop, and test software applications using various programming languages and technologies\
+ Collaborate with business stakeholders to understand requirements and develop solutions that meet their needs
+ Work with cross-functional teams to ensure seamless integration with existing systems
+ Participate in code reviews and contribute to the improvement of the overall code quality
+ Troubleshoot and resolve technical issues in a timely and efficient manner
+ Who you are
+ A degree in Computer Science, Information Technology, or a related discipline.
+ At least 5 years of experience developing enterprise applications or data integration solutions.
+ Proficient in Java, Spring Boot, SQL, and PostgreSQL .
+ Hands-on experience with Apache Kafka, Confluent Kafka, CDC, and ETL/ELT pipeline development .
+ Experience developing REST APIs, web applications, and reusable data integration components.
+ Knowledge of Python/Bash automation, Git, CI/CD, and Linux environments.
+ Strong troubleshooting skills and experience supporting production-critical systems.
+ Good communication and collaboration skills, preferably with banking domain exposure.
+ What we offer: 
+Competitive base salary. A suite of holistic, flexible benefits to suit every lifestyle. Community initiatives. Industry-leading learning and professional development opportunities. Your wellbeing, growth and aspirations are every bit as cared for as the needs of our customers.
